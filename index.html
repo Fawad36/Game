@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Forest Arcade</title>
+<meta name="claude:search" content="Forest Arcade is a browser game portal with four playable games: a platformer, a memory-card puzzle, a maze adventure and an endless sky-jumper, each with 20 levels, stars and saved progress. It has a deep green and gold fantasy look. Similar to a retro arcade collection.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<header class="nav"><span class="logo">🌲 Forest Arcade</span><nav>
+<button data-n="home">Home</button><button data-n="games">Games</button><button data-n="prog">My Progress</button><button data-n="set">Settings</button><button id="snd" aria-label="Toggle sound">🔊</button></nav></header>
+
+<div id="home">
+<section class="hero"><div id="pts"></div><h1>Four Worlds. Endless Adventures.</h1><p>Platforms, puzzles, mazes and sky climbs. Eighty levels, saved on this device. No account needed.</p>
+<div class="row"><button class="btn" id="pn">Play now</button><button class="btn g" id="ex">Explore games</button></div></section>
+<div class="wrap"><h2 id="games">Games</h2><div class="cards" id="cards"></div>
+<div class="card" style="padding:.8rem;margin-bottom:1rem"><div id="rank"></div><button class="btn" id="gift" style="margin-top:.6rem"></button></div><h2>Your numbers</h2><div class="stats" id="stats"></div>
+<h2 id="prog">My progress</h2><div class="card" style="padding:.8rem"><table id="pt"></table><div class="ach" id="ach"></div></div></div></div>
+
+<section id="lv" hidden><div class="wrap"><div class="bar"><button class="btn g" id="lh">Home</button><h2 id="lt" style="margin:0;flex:1"></h2><button class="btn g" id="lr">Reset progress</button></div><div id="lm"></div></div></section>
+
+<section id="play" hidden><div class="wrap" style="text-align:center"><div class="bar" style="text-align:left">
+<button class="btn" id="bp">Pause</button><button class="btn g" id="br">Restart</button><button class="btn g" id="bl">Levels</button><button class="btn g" id="bh">Home</button><button class="btn g" id="bs">Sound</button><button class="btn g" id="bf">Fullscreen</button><div class="hud" id="hud"></div></div>
+<div class="stage" id="stage"><canvas id="cv" width="640" height="400"></canvas><div class="board" id="bd" hidden></div><div class="ov" id="ov" hidden></div></div>
+<div id="tc"></div></div></section>
+
+<footer><div><section><h4>About</h4>Forest Arcade: four original games, 20 levels each, all drawn in code.</section><section><h4>Credits</h4>All art and sound are generated in the browser. No third-party assets. Emoji glyphs come from your device’s font.</section><section><h4>Controls</h4>Platformer: A/D or arrows, Space jumps. Sky Hopper: A/D or arrows. Maze: arrows or WASD. Memory: click or tap. Esc or P pauses.</section><section><h4>Privacy</h4>Progress is stored only in this browser’s local storage. Nothing is sent anywhere.</section></div></footer>
+<div class="md" id="md" hidden><div id="mb"></div></div>
+
+<script src="js/app.js" defer></script></body></html>
